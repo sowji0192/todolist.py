@@ -20,9 +20,9 @@ elif choice == '3':
 
 elif choice == '4':
     if num2 != 0:
-        print("Result =", num1 / num2)
+     print("Result =", num1 / num2)
     else:
-        print("Error: Division by zero is not allowed.")
+     print("Error: Division by zero is not allowed.")
 
 else:
     print("Invalid choice")
